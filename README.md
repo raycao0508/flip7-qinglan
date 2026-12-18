@@ -21,13 +21,14 @@
 └── games/flip7/index.html  # Flip 7 · 清澜版（含 MQTT 联机）
 ```
 
-## 账号系统说明
+## 账号系统
 
-GitHub Pages 只能托管静态网页，**不能执行后端代码**，所以注册/登录/管理员后台需要接一个免费后端 API：
+GitHub Pages 只能托管静态网页，注册/登录/管理员后台使用免费后端：
 
-- 后端代码在另一个仓库 `tabletopgamelab` 中（Cloudflare Pages Functions + D1）。
-- 部署后，把后端地址填进 `assets/config.js` 的 `window.TGL_API_BASE`（例如 `https://tabletopgamelab.pages.dev`）即可。
-- 在未配置后端之前：主页桌游列表会显示 Flip 7（内置兜底），Flip 7 可正常游玩，但注册/登录/管理后台不可用。
+- 后端 API 已部署：**https://tabletopgamelab.pages.dev**（Cloudflare Pages + D1）
+- `assets/config.js` 中的 `window.TGL_API_BASE` 已指向该地址；登录使用 Bearer Token，跨域调用。
+- 后端源码在另一个仓库 `tabletopgamelab`。
+- 初始管理员：用户名 `raycao0508`（登录后请立刻修改密码）。
 
 ## 更新 Flip 7
 
