@@ -10,7 +10,7 @@
 /
 ├── index.html              # 社团主页 + 桌游列表
 ├── login.html              # 登录
-├── register.html           # 注册（用户名 + 密码，无需邮箱）
+├── register.html           # 注册（用户名 + 邮箱 + 密码）
 ├── account.html            # 我的账号 / 修改密码
 ├── admin.html              # 管理员后台（用户管理 + 桌游管理）
 ├── flip7.html              # 旧链接跳转到 games/flip7/
